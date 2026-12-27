@@ -1,0 +1,13 @@
+# Configuration markdownlint-cli2
+# Doc : https://github.com/DavidAnson/markdownlint-cli2
+
+ignores:
+  - "**/node_modules/**"
+
+config:
+  # Texte français : pas de limite de longueur de ligne
+  MD013: false
+  # Autoriser le HTML inline (<br>, <details>, etc.)
+  MD033: false
+  # Ne pas exiger un titre # en première ligne de chaque fichier
+  MD041: false
